@@ -1,6 +1,14 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
-    "strict": true
-  }
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@shared/*": ["src/shared/*"],
+      "@calibration/*": ["src/calibration/*"],
+      "@app/*": ["src/app/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"]
 }
